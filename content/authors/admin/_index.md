@@ -50,10 +50,6 @@ profiles:
 ## About me
 I am a postdoctoral researcher in applied mathematics at LAGA, Université Sorbonne Paris Nord. I develop and analyse mathematical models for physiological processes. My current work focuses on pulmonary mucociliary transport and inverse problems involving active cilia and dental implant osseointegration. During my PhD at Inria Paris and the Laboratoire Jacques-Louis Lions, I studied fluid–structure interaction with contact, motivated by heart valve simulation.
 
-{{< html >}}
-<p><a class="inline-flex items-center rounded-lg border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700" href="/uploads/resume.pdf" download>Download CV</a></p>
-{{< /html >}}
-
 #### Contact information
 marguerite(dot)champion(at)inria(dot)fr
 
