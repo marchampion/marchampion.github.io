@@ -47,11 +47,11 @@ profiles:
 
 ---
 
-I develop and analyse mathematical models for physiological processes. My work combines partial differential equations, numerical simulation and inverse problems.
+I am a postdoctoral researcher in applied mathematics at LAGA, Université Sorbonne Paris Nord. I develop and analyse mathematical models for physiological processes. My current work focuses on multiscale modelling of pulmonary mucociliary transport and on inverse problems in elastodynamics involving immersed active cilia and dental implant osseointegration. During my PhD at Inria Paris and the Laboratoire Jacques-Louis Lions, I studied fluid–structure interaction with contact, motivated by heart valve simulation.
 
 ## Research
 
-- **Lung-scale mucociliary transport.** I model mucus transport across the bronchial tree to investigate how mucus plugs form, in collaboration with Isabelle Dupin and the Centre de Recherche Cardio-Thoracique de Bordeaux (CRCTB).
+- **Lung-scale mucociliary transport.** I model mucus transport across the bronchial tree to investigate how mucus plugs form, in collaboration with Isabelle Dupin and the [Centre de Recherche Cardio-Thoracique de Bordeaux (CRCTB)](https://www.crctb.fr/).
 - **Inverse problems in elastodynamics.** I study immersed active cilia and work on parameter identification for dental implant osseointegration through the ANR DynImplant project.
 - **Fluid–structure interaction with contact.** During my PhD, I analysed reduced porous-layer models and simulated contact in idealised heart valves.
 
