@@ -20,8 +20,7 @@ sections:
       #  url: uploads/resume.pdf
     design:
       css_class: black
-      background:
-        color: white
+      # background:
         #image:
           # Add your image background to `assets/media/`.
         #  filename: stacked-peaks.svg
