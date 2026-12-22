@@ -51,7 +51,7 @@ I develop and analyse mathematical models for physiological processes. My work c
 
 ## Research
 
-- **Lung-scale mucociliary transport.** I model mucus transport across the bronchial tree to investigate how mucus plugs form.
+- **Lung-scale mucociliary transport.** I model mucus transport across the bronchial tree to investigate how mucus plugs form, in collaboration with Isabelle Dupin and the Centre de Recherche Cardio-Thoracique de Bordeaux (CRCTB).
 - **Inverse problems in elastodynamics.** I study immersed active cilia and work on parameter identification for dental implant osseointegration through the ANR DynImplant project.
 - **Fluid–structure interaction with contact.** During my PhD, I analysed reduced porous-layer models and simulated contact in idealised heart valves.
 
