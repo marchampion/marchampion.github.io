@@ -1,0 +1,9 @@
+{{- $icon := resources.GetMatch "media/icon.png" -}}
+{{- if eq . 32 -}}
+  {{- $icon = resources.Get "favicon.png" -}}
+{{- else if eq . 180 -}}
+  {{- $icon = resources.Get "apple-touch-icon.png" -}}
+{{- else -}}
+  {{- $icon = $icon.Fill (printf "%sx%s Center" (string .) (string .)) -}}
+{{- end -}}
+{{- return $icon -}}
