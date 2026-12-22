@@ -29,8 +29,8 @@ marketing:
 # Site header
 header:
   navbar:
-    enable: false
-    blox: "navbar"
+    enable: true
+    blox: "floating-theme-toggler"
     fixed_to_top: true
     show_search: true
     show_theme_chooser: true
