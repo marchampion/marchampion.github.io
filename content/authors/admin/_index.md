@@ -17,12 +17,12 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: PhD student
+role: Postdoctoral Researcher in Applied Mathematics
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Inria team COMMEDIA
-    url: https://team.inria.fr/commedia/
+  - name: LAGA, Université Sorbonne Paris Nord
+    url: https://www.math.univ-paris13.fr/laboratoire/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
@@ -48,50 +48,63 @@ profiles:
 ---
 
 ## About me
-I’m Marguerite Champion, a PhD student at [Inria Paris](https://www.inria.fr/en) and the [Laboratoire Jacques-Louis Lions (LJLL)](https://www.ljll.math.upmc.fr/), working within the [COMMEDIA team](https://team.inria.fr/commedia/), which focuses on the numerical simulation of bio-fluids.
-My research is supervised by [Céline Grandmont](https://team.inria.fr/commedia/grandmont/), [Miguel A. Fernandez](https://team.inria.fr/commedia/fernandez/), [Fabien Vergnet](https://vergnet.pages.math.cnrs.fr/) and [Marina Vidrascu](https://team.inria.fr/commedia/vidrascu/).
-I focus on the difficulties specific to contact in fluid-structure interaction context, motivated by application to heart valves simulations. My work explores how wall roughness affects contact dynamics.
-<!-- study the fluid-structure-contact model of [_Burman and al., 2022_](https://www.sciencedirect.com/science/article/pii/S0045782522000457), which has the particularity to take into account the rugosity of the surfaces via a surfacic porous seepage modeling. I adopt a mathematical analysis point of view to assess the influence of the seepage model on the contact dynamics.-->
+I am a postdoctoral researcher in applied mathematics at LAGA, Université Sorbonne Paris Nord. I develop and analyse mathematical models for physiological processes. My current work focuses on pulmonary mucociliary transport and inverse problems involving active cilia and dental implant osseointegration. During my PhD at Inria Paris and the Laboratoire Jacques-Louis Lions, I studied fluid–structure interaction with contact, motivated by heart valve simulation.
 
-#### Contact information:
-Centre Inria Paris, Office B404 <br>
+{{< html >}}
+<p><a class="inline-flex items-center rounded-lg border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700" href="/uploads/resume.pdf" download>Download CV</a></p>
+{{< /html >}}
+
+#### Contact information
 marguerite(dot)champion(at)inria(dot)fr
+
  {{< html >}}
 <div class="interests-education-container">
   <div class="interests">
-    <h3>Interests</h2>
+    <h3>Interests</h3>
     <ul>
-      <li>Mathematical modeling & analysis </li>
-      <li>Fluid-structure-contact interaction</li>
+      <li>Mathematical modelling, PDE analysis and numerical simulation</li>
+      <li>Fluid–structure interaction with contact</li>
+      <li>Multiscale modelling and mucociliary transport</li>
+      <li>Inverse problems in elastodynamics</li>
     </ul>
   </div>
 
   <div class="education">
-    <h3>Education</h2>
-    <p>🎓 <strong>PhD in Applied Mathematics (ongoing)</strong><br>
+    <h3>Education</h3>
+    <p>🎓 <strong>PhD in Applied Mathematics (2021–2025)</strong><br>
     Inria and Laboratoire Jacques-Louis Lions</p>
 
     <p>🎓 <strong>Ingénieur Civil</strong><br>
-    Ecole des Mines de Paris</p>
+    École des Mines de Paris (2017–2020)</p>
   </div>
 </div>
 {{< /html >}}
 
+## Research
+
+- **Inverse problems in elastodynamics (since October 2026).** At LAGA, I study the dynamics of immersed active cilia and work on parameter identification in dental implant osseointegration through the ANR DynImplant project.
+- **Lung-scale mucociliary transport (since May 2026).** In a collaboration between the Institut de Mathématiques de Bordeaux and LAGA, I develop a multiscale model of transport in the bronchial tree to investigate how mucus plugs form.
+- **Fluid–structure interaction with contact (PhD, 2021–2025).** At [Inria Paris](https://www.inria.fr/en) and the [Laboratoire Jacques-Louis Lions](https://www.ljll.math.upmc.fr/), I analysed reduced porous-layer models and simulated contact in idealised heart valves. My supervisors were [Miguel A. Fernández](https://team.inria.fr/commedia/fernandez/), [Céline Grandmont](https://team.inria.fr/commedia/grandmont/), [Fabien Vergnet](https://vergnet.pages.math.cnrs.fr/) and [Marina Vidrascu](https://team.inria.fr/commedia/vidrascu/).
+
 ## Publications
-Marguerite Champion, Miguel A. Fernández, Céline Grandmont, Fabien Vergnet, Marina Vidrascu  (2024). [_On the analysis of a mechanically consistent model of fluid-structure-contact interaction._](https://www.aimspress.com/article/doi/10.3934/mine.2024018)  *Mathematics in Engineering.*
+
+- Marguerite Champion, Daniele Corti, Miguel A. Fernández, Céline Grandmont and Fabien Vergnet (2026). [*A reduced seepage model for fluid-structure-contact interaction with moving interfaces*](https://hal.science/view/index/docid/5626925). Preprint, HAL hal-05626925.
+- Marguerite Champion (2025). [*Modelling, analysis and simulation of fluid-structure interaction with contact*](https://theses.hal.science/tel-05469998). PhD thesis, HAL tel-05469998.
+- Marguerite Champion, Miguel A. Fernández, Céline Grandmont, Fabien Vergnet and Marina Vidrascu (2024). [*On the analysis of a mechanically consistent model of fluid-structure-contact interaction*](https://www.aimspress.com/article/doi/10.3934/mine.2024018). *Mathematics in Engineering*.
 
 ## Scientific talks
 1. ECCOMAS Coupled Conference, Greece, June 2023, talk in minisymposium
 2. Lions-Magenes Days 2024, Pavia, invited speaker
 3. ECCOMAS Congress 2024, Lisbon, June 2024, talk in minisymposium
-
+4. MAP5 Analysis, Modeling and Simulation Working Group, November 2025, invited talk
+5. CSM Seminar, Institut de Mathématiques de Bordeaux, June 2026, invited talk
 
 ## Teaching
+- Teaching assistant, Finite Difference Methods, Sup Galilée, Université Sorbonne Paris Nord (2026, 15 hours)
 - TD & TP, Numerical Analysis, L3 mathématiques, Sorbonne Université (2023 24h, 2024 48h)
-- TD, Programmation Python
-pour les mathématiques, L2 mathématiques, Sorbonne Université (2022 32h, 2023 32h)
+- TD, Programmation Python pour les mathématiques, L2 mathématiques, Sorbonne Université (2022 32h, 2023 32h)
 
-## Side activity
+## Outreach
 
-Co-organizer of ["Rendez-vous des Jeunes Mathématiciennes et Informaticiennes"](https://filles-et-maths.fr/rjmi/), Inria Paris, October 2023.
+I co-organised the [Rendez-vous des Jeunes Mathématiciennes et Informaticiennes](https://filles-et-maths.fr/rjmi/) at Inria Paris in October 2023. We welcomed 30 female high school students for the two-day event.
 
