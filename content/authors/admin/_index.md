@@ -28,7 +28,7 @@ organizations:
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: at-symbol
-    url: 'mailto:marguerite.champion@inria.fr'
+    url: 'mailto:champion@math.univ-paris13.fr'
     label: E-mail Me
 #  - icon: brands/x
 #    url: https://twitter.com/GetResearchDev
@@ -47,60 +47,23 @@ profiles:
 
 ---
 
-## About me
-I am a postdoctoral researcher in applied mathematics at LAGA, Université Sorbonne Paris Nord. I develop and analyse mathematical models for physiological processes. My current work focuses on pulmonary mucociliary transport and inverse problems involving active cilia and dental implant osseointegration. During my PhD at Inria Paris and the Laboratoire Jacques-Louis Lions, I studied fluid–structure interaction with contact, motivated by heart valve simulation.
-
-#### Contact information
-marguerite(dot)champion(at)inria(dot)fr
-
- {{< html >}}
-<div class="interests-education-container">
-  <div class="interests">
-    <h3>Interests</h3>
-    <ul>
-      <li>Mathematical modelling, PDE analysis and numerical simulation</li>
-      <li>Fluid–structure interaction with contact</li>
-      <li>Multiscale modelling and mucociliary transport</li>
-      <li>Inverse problems in elastodynamics</li>
-    </ul>
-  </div>
-
-  <div class="education">
-    <h3>Education</h3>
-    <p>🎓 <strong>PhD in Applied Mathematics (2021–2025)</strong><br>
-    Inria and Laboratoire Jacques-Louis Lions</p>
-
-    <p>🎓 <strong>Ingénieur Civil</strong><br>
-    École des Mines de Paris (2017–2020)</p>
-  </div>
-</div>
-{{< /html >}}
+I develop and analyse mathematical models for physiological processes. My work combines partial differential equations, numerical simulation and inverse problems.
 
 ## Research
 
-- **Inverse problems in elastodynamics (since October 2026).** At LAGA, I study the dynamics of immersed active cilia and work on parameter identification in dental implant osseointegration through the ANR DynImplant project.
-- **Lung-scale mucociliary transport (since May 2026).** In a collaboration between the Institut de Mathématiques de Bordeaux and LAGA, I develop a multiscale model of transport in the bronchial tree to investigate how mucus plugs form.
-- **Fluid–structure interaction with contact (PhD, 2021–2025).** At [Inria Paris](https://www.inria.fr/en) and the [Laboratoire Jacques-Louis Lions](https://www.ljll.math.upmc.fr/), I analysed reduced porous-layer models and simulated contact in idealised heart valves. My supervisors were [Miguel A. Fernández](https://team.inria.fr/commedia/fernandez/), [Céline Grandmont](https://team.inria.fr/commedia/grandmont/), [Fabien Vergnet](https://vergnet.pages.math.cnrs.fr/) and [Marina Vidrascu](https://team.inria.fr/commedia/vidrascu/).
+- **Lung-scale mucociliary transport.** I model mucus transport across the bronchial tree to investigate how mucus plugs form.
+- **Inverse problems in elastodynamics.** I study immersed active cilia and work on parameter identification for dental implant osseointegration through the ANR DynImplant project.
+- **Fluid–structure interaction with contact.** During my PhD, I analysed reduced porous-layer models and simulated contact in idealised heart valves.
 
 ## Publications
 
-- Marguerite Champion, Daniele Corti, Miguel A. Fernández, Céline Grandmont and Fabien Vergnet (2026). [*A reduced seepage model for fluid-structure-contact interaction with moving interfaces*](https://hal.science/view/index/docid/5626925). Preprint, HAL hal-05626925.
-- Marguerite Champion (2025). [*Modelling, analysis and simulation of fluid-structure interaction with contact*](https://theses.hal.science/tel-05469998). PhD thesis, HAL tel-05469998.
-- Marguerite Champion, Miguel A. Fernández, Céline Grandmont, Fabien Vergnet and Marina Vidrascu (2024). [*On the analysis of a mechanically consistent model of fluid-structure-contact interaction*](https://www.aimspress.com/article/doi/10.3934/mine.2024018). *Mathematics in Engineering*.
+- [*A reduced seepage model for fluid-structure-contact interaction with moving interfaces*](https://hal.science/view/index/docid/5626925) (2026, preprint).
+- [*Modelling, analysis and simulation of fluid-structure interaction with contact*](https://theses.hal.science/tel-05469998) (2025, PhD thesis).
+- [*On the analysis of a mechanically consistent model of fluid-structure-contact interaction*](https://www.aimspress.com/article/doi/10.3934/mine.2024018) (2024, journal article).
 
-## Scientific talks
-1. ECCOMAS Coupled Conference, Greece, June 2023, talk in minisymposium
-2. Lions-Magenes Days 2024, Pavia, invited speaker
-3. ECCOMAS Congress 2024, Lisbon, June 2024, talk in minisymposium
-4. MAP5 Analysis, Modeling and Simulation Working Group, November 2025, invited talk
-5. CSM Seminar, Institut de Mathématiques de Bordeaux, June 2026, invited talk
+## Teaching & Outreach
 
-## Teaching
-- Teaching assistant, Finite Difference Methods, Sup Galilée, Université Sorbonne Paris Nord (2026, 15 hours)
-- TD & TP, Numerical Analysis, L3 mathématiques, Sorbonne Université (2023 24h, 2024 48h)
-- TD, Programmation Python pour les mathématiques, L2 mathématiques, Sorbonne Université (2022 32h, 2023 32h)
+I was a teaching assistant for Finite Difference Methods at Sup Galilée in 2026. At Sorbonne Université, I taught numerical analysis and Python programming.
 
-## Outreach
-
-I co-organised the [Rendez-vous des Jeunes Mathématiciennes et Informaticiennes](https://filles-et-maths.fr/rjmi/) at Inria Paris in October 2023. We welcomed 30 female high school students for the two-day event.
+I co-organised the [Rendez-vous des Jeunes Mathématiciennes et Informaticiennes](https://filles-et-maths.fr/rjmi/) at Inria Paris in October 2023, welcoming 30 female high school students.
 
